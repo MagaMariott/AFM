@@ -1,0 +1,33 @@
+# данные и артефакты (выдаются / генерируются локально)
+data/transactions.csv
+data/gold_set.csv
+data/categories.json
+transactions.csv
+gold_set.csv
+categories.json
+задание.md
+*.pdf
+scripts/generate_notebook.py
+data/cleaned_transactions.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# прочее
+dist/
+build/
+node_modules/
